@@ -13,7 +13,9 @@ Welcome to the map4frontline wiki!
 ### 
 
 - 커밋 단장 https://www.jetbrains.com/help/idea/edit-project-history.html
-- 풀 요청 
+  - 메시지만 수정할 거면 reword
+- 풀 요청 https://www.jetbrains.com/help/webstorm/2016.3/creating-a-pull-request.html
+  - 원격이 github 일 때만 가능하다고 함 [링크](https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000055470/comments/115000065124)
 - 풀 요청 보기
   - 10월 eap 버전에서 제공 https://blog.jetbrains.com/idea/2018/10/intellij-idea-2018-3-eap-github-pull-requests-and-more/
 
